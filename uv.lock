@@ -382,7 +382,7 @@ wheels = [
 
 [[package]]
 name = "json-schema-for-humans"
-version = "1.5.1"
+version = "2.1.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
@@ -394,9 +394,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e8/4c/83fc5c339cabfc0d14717c843f506ad2e70a197b6f2c139bb7b2a27e368b/json_schema_for_humans-1.5.1.tar.gz", hash = "sha256:a43023f6c1b99f8e75126cc824c22992d8f55e941060aa3fddfc7c38de3cb973", size = 256753, upload-time = "2025-11-21T14:55:54.536Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/82/7b10dc128589f48dc982fac86247ab973d6fb917bcb6b4129d86968ca7b7/json_schema_for_humans-2.1.2.tar.gz", hash = "sha256:e09176c83d311b300584b6ac04ebf2f16daf756e0e3f0692fddd1c95e261fbc2", size = 261185, upload-time = "2026-12-22T19:50:56.662Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a1/97/1e9a730a7d7674d6022e9eaabff9218ba096b310cef712c004854248a64b/json_schema_for_humans-1.5.1-py3-none-any.whl", hash = "sha256:6b5bb65c8ccfb46219352f3da32312c9d904c08790bb96f43f109338c2141478", size = 285017, upload-time = "2025-11-21T14:55:53.26Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/43/f3cac2fcb4d3baa8fcfe4e236ac741c4fc4dd7bb5d71aa8ecf0fa06f8875/json_schema_for_humans-2.1.2-py3-none-any.whl", hash = "sha256:8aee2a7b9f53bd4524debcfa20d41b425e88fd0394db0ab831e0537a1f9f38fc", size = 293596, upload-time = "2026-12-22T19:50:55.376Z" },
 ]
 
 [[package]]
@@ -422,7 +422,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "httpx2", specifier = "==2.18.1" },
-    { name = "json-schema-for-humans", specifier = "==1.5.1" },
+    { name = "json-schema-for-humans", specifier = "==2.1.2" },
     { name = "starlette", specifier = "==1.10.0" },
 ]
 
@@ -438,11 +438,11 @@ dev = [
 
 [[package]]
 name = "markdown2"
-version = "2.5.5"
+version = "2.5.6"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e4/ae/07d4a5fcaa5509221287d289323d75ac8eda5a5a4ac9de2accf7bbcc2b88/markdown2-2.5.5.tar.gz", hash = "sha256:001547e68f6e7fcf0f1cb83f7e82f48aa7d48b2c6a321f0cd20a853a8a2d1664", size = 157249, upload-time = "2026-03-02T20:46:53.411Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/33/71/d9aa82acea3a2a36681aa1e0b5e50ffa66c2008465613c428a88d67b53d4/markdown2-2.5.6.tar.gz", hash = "sha256:44242359111d68fd6fc8bf9d04f4dc86f61937dcb70d248cd509228cb36e39bf", size = 176705, upload-time = "2026-12-01T21:30:55.698Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/43/af/4b3891eb0a49d6cfd5cbf3e9bf514c943afc2b0f13e2c57cc57cd88ecc21/markdown2-2.5.5-py3-none-any.whl", hash = "sha256:be798587e09d1f52d2e4d96a649c4b82a778c75f9929aad52a2c95747fa26941", size = 56250, upload-time = "2026-03-02T20:46:52.032Z" },
+    { url = "https://files.pythonhosted.org/packages/8b/7c/52033efbade3d9cdb29d2edc5c47d6694cd0a60e6d8715e0f684ef4b3bbc/markdown2-2.5.6-py3-none-any.whl", hash = "sha256:6008cc1b170ed25492ead055ad6057ec967167d35e4d8e1c91c7f338f24d1f37", size = 59693, upload-time = "2026-12-01T21:30:54.725Z" },
 ]
 
 [[package]]
