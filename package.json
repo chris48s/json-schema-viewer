@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "vercel": "^69.1.0"
+    "vercel": "^69.12.0"
   },
   "scripts": {
     "start": "LOCAL=true vercel dev"
